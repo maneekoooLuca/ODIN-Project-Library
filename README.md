@@ -10,4 +10,4 @@ A simple library application built with HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-https://maneekooluca.github.io/ODIN-Project-Library/
+[https://maneekooluca.github.io/ODIN-Project-Library/](https://maneekoooluca.github.io/ODIN-Project-Library/)
